@@ -1,47 +1,47 @@
 export const shopItems = [
     {
-        id: 'extra_work',
-        name: 'Extra Work Shift',
-        price: 5000,
-        description: 'Allows 1 extra use of the `/work` command.',
+        id: 'bento',
+        name: 'Bento',
+        price: 1850,
+        description: 'Allows 1 use of the `/eat` command.',
         type: 'consumable',
-        maxQuantity: 5,
+        maxQuantity: 10,
 cooldown: 86400000,
         effect: {
             type: 'command_boost',
-            command: 'work',
+            command: 'eat',
             uses: 1
         }
     },
     {
-        id: 'bank_upgrade_1',
-        name: 'Bank Upgrade I',
-        price: 15000,
-        description: 'Increases bank capacity and allows more funds to be deposited.',
-        type: 'upgrade',
-        maxLevel: 5,
+        id: 'ink',
+        name: 'Ink',
+        price: 16000,
+        description: 'Allows the user to use confessions',
+        type: 'increases usage /confess',
+        maxLevel: 15,
         effect: {
-            type: 'bank_capacity',
+            type: 'confession_capacity',
             multiplier: 1.5
         }
     },
     {
-        id: 'diamond_pickaxe',
-        name: 'Diamond Pickaxe',
+        id: 'staff_permit',
+        name: 'Staff permit',
         price: 50000,
-        description: 'Increases yield from `/mine`',
-        type: 'tool',
-        durability: 100,
-        effect: {
-            type: 'mining_yield',
+        description: 'allows you to apply for Staff apps',
+        type: 'application',
+        durability: ,
+        effect: 
+            type: 'app_permit',
             multiplier: 2.0
         }
     },
     {
-        id: 'premium_role',
-        name: 'Premium Server Role',
+        id: 'vip',
+        name: 'premium role',
         price: 15000,
-        description: 'A special role granting a fancy color and a 10% daily bonus.',
+        description: 'A special role granting a 10% daily bonus and a specialized role.',
         type: 'role',
 roleId: null,
         effect: {
